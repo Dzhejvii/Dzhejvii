@@ -1,7 +1,7 @@
 <h1 align="center">hey, I'm Dzhejvii 👋</h1>
 
 <p align="center">
-  I build fast, small software and games, and I don't like bloat.
+  I build fast, small software and games.
 </p>
 
 ---
